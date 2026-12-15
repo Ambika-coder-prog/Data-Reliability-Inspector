@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Data Reliability Inspector (IDRI)",
+  "description": "Trust Your Data Before You Trust Your Decisions. Automated data quality inspection, anomaly detection, smart cleaning recommendations, and audit exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
